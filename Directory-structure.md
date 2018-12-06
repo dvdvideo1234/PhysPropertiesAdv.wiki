@@ -1,8 +1,16 @@
 ### You can find the quick reference to every file or folder below  
 `╔`PhysPropertiesAdv  
+`╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master) [0B]  
+`╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob) [0B]  
 `╠═══`[`data`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data)  
+`║ˑˑˑ╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data) [0B]  
+`║ˑˑˑ╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master) [0B]  
 `║ˑˑˑ╠═══`[`physprop_adv`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/physprop_adv)  
+`║ˑˑˑ║ˑˑˑ╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/physprop_adv) [0B]  
+`║ˑˑˑ║ˑˑˑ╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data) [0B]  
 `║ˑˑˑ║ˑˑˑ╚═══`[`materials`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/physprop_adv/materials)  
+`║ˑˑˑ║ˑˑˑˑˑˑˑ╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/physprop_adv/materials) [0B]  
+`║ˑˑˑ║ˑˑˑˑˑˑˑ╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/physprop_adv) [0B]  
 `║ˑˑˑ║ˑˑˑˑˑˑˑ╠═══`[`All Materials.txt`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/physprop_adv/materials/All%20Materials.txt) [1kB]  
 `║ˑˑˑ║ˑˑˑˑˑˑˑ╠═══`[`Counter-Strike Source.txt`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/physprop_adv/materials/Counter-Strike%20Source.txt) [76B]  
 `║ˑˑˑ║ˑˑˑˑˑˑˑ╠═══`[`Garry's mod.txt`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/physprop_adv/materials/Garry's%20mod.txt) [132B]  
@@ -23,18 +31,32 @@
 `║ˑˑˑ║ˑˑˑˑˑˑˑ╠═══`[`VMSP Terrain.txt`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/physprop_adv/materials/VMSP%20Terrain.txt) [63B]  
 `║ˑˑˑ║ˑˑˑˑˑˑˑ╚═══`[`VMSP Wood.txt`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/physprop_adv/materials/VMSP%20Wood.txt) [62B]  
 `║ˑˑˑ╚═══`[`workshop`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/workshop)  
+`║ˑˑˑˑˑˑˑ╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/workshop) [0B]  
+`║ˑˑˑˑˑˑˑ╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data) [0B]  
 `║ˑˑˑˑˑˑˑ╠═══`[`addon.json`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/workshop/addon.json) [320B]  
 `║ˑˑˑˑˑˑˑ╠═══`[`addon.txt`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/workshop/addon.txt) [124B]  
 `║ˑˑˑˑˑˑˑ╠═══`[`description.txt`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/workshop/description.txt) [3kB]  
 `║ˑˑˑˑˑˑˑ╚═══`[`key.txt`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/data/workshop/key.txt) [9B]  
 `╠═══`[`license`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/license) [34kB]  
 `╠═══`[`lua`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua)  
+`║ˑˑˑ╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua) [0B]  
+`║ˑˑˑ╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master) [0B]  
 `║ˑˑˑ╠═══`[`physprop_adv`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/physprop_adv)  
+`║ˑˑˑ║ˑˑˑ╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/physprop_adv) [0B]  
+`║ˑˑˑ║ˑˑˑ╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua) [0B]  
 `║ˑˑˑ║ˑˑˑ╚═══`[`lang`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/physprop_adv/lang)  
+`║ˑˑˑ║ˑˑˑˑˑˑˑ╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/physprop_adv/lang) [0B]  
+`║ˑˑˑ║ˑˑˑˑˑˑˑ╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/physprop_adv) [0B]  
 `║ˑˑˑ║ˑˑˑˑˑˑˑ╚═══`[`bg.lua`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/physprop_adv/lang/bg.lua) [1kB]  
 `║ˑˑˑ╚═══`[`weapons`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/weapons)  
+`║ˑˑˑˑˑˑˑ╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/weapons) [0B]  
+`║ˑˑˑˑˑˑˑ╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua) [0B]  
 `║ˑˑˑˑˑˑˑ╚═══`[`gmod_tool`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/weapons/gmod_tool)  
+`║ˑˑˑˑˑˑˑˑˑˑˑ╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/weapons/gmod_tool) [0B]  
+`║ˑˑˑˑˑˑˑˑˑˑˑ╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/weapons) [0B]  
 `║ˑˑˑˑˑˑˑˑˑˑˑ╚═══`[`stools`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/weapons/gmod_tool/stools)  
+`║ˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑ╠═══`[`.`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/weapons/gmod_tool/stools) [0B]  
+`║ˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑ╠═══`[`..`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/weapons/gmod_tool) [0B]  
 `║ˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑ╚═══`[`physprop_adv.lua`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/lua/weapons/gmod_tool/stools/physprop_adv.lua) [13kB]  
 `╠═══`[`readme.md`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/readme.md) [1kB]  
 `╚═══`[`workshop_publish.bat`](https://github.com/dvdvideo1234/PhysPropertiesAdv/blob/master/workshop_publish.bat) [1kB]  
