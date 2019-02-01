@@ -6,7 +6,7 @@ you want to use.
 ### Types
 The data is divided by TYPE-s which represents the physical
 property category you want to apply. These values are taken
-from [the file names residing here](https://github.com/dvdvideo1234/PhysPropertiesAdv/tree/master/data/physprop_adv). Don't worry if you don't like [da wae](https://knowyourmeme.com/memes/ugandan-knuckles) I named these. You can easily change any type by renaming the associated file with it. I am not going to explain to you [how to rename a file](https://www.computerhope.com/issues/ch000846.htm),
+from [the file names residing here](https://github.com/dvdvideo1234/PhysPropertiesAdv/tree/master/data/physprop_adv/materials). Don't worry if you don't like [da wae](https://knowyourmeme.com/memes/ugandan-knuckles) I named these. You can easily change any type by renaming the associated file with it. I am not going to explain to you [how to rename a file](https://www.computerhope.com/issues/ch000846.htm),
 oops, though make sure that the extension is `*.txt`.
 
 ### Names
