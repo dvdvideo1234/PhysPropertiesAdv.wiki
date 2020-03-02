@@ -12,8 +12,8 @@ oops, though make sure that the extension is `*.txt`.
 ### Names
 After you create a type, then you must populate its related text
 file with the properties you need. You can put the property names
-in the files divided with space characters ( regular space, tabs, new lines).
-Just make sure its like `metal wood`, not `metalwood` or `metal,wood`
+in the files divided with space characters ( regular space, tabs, newlines).
+Just make sure it's like `metal wood`, **not** `metalwood` or `metal,wood`
 
 ### Examples
 You can find the described structure above in the [tool's configuration folder](https://github.com/dvdvideo1234/PhysPropertiesAdv/tree/master/data/physprop_adv).
