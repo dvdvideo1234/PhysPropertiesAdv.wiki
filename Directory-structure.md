@@ -30,7 +30,7 @@
 `║       ╠═══`[`description.txt`][ref-29-description.txt] [1kB]  
 `║       ╚═══`[`key.txt`][ref-30-key.txt] [9B]  
 `╠═══`[`license`][ref-31-license] [34kB]  
-`╠═══`[`lua`][ref-32-lua] --> Contains all GLua woremod sub-addons  
+`╠═══`[`lua`][ref-32-lua] --> Contains all GLua wiremod sub-addons  
 `║   ╠═══`[`physprop_adv`][ref-33-physprop%5Fadv]  
 `║   ║   ╚═══`[`lang`][ref-34-lang]  
 `║   ║       ╠═══`[`bg.lua`][ref-35-bg.lua] [1kB]  
